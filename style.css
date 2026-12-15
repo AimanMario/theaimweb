@@ -1,0 +1,20 @@
+h1 {text-align: center;
+	color: white;
+	font-family: Comic Sans ms}
+p {text-align: center;
+	color: white;
+	font-family: helvetica}
+li {text-align: center;}
+img {image-align: center;}
+ul {text-align: center;}
+div {	text-align: center;
+	background-image: url("img/stonedark.png");
+	padding: 30px;
+	margin: 50px;}
+hr { width: 300px;
+	color: black;
+	background-color: white;
+	height: 30px;
+	text-align: center;
+	font-family: Times New Roman;
+	}
